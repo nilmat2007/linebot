@@ -1,0 +1,1 @@
+ALTER TABLE public.credit_transactions ADD COLUMN sender_user_id text DEFAULT NULL;

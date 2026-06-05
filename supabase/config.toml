@@ -1,0 +1,13 @@
+project_id = "nifpsplsmgledlnsvzqz"
+
+[functions.send-line-message]
+verify_jwt = false
+
+[functions.line-webhook]
+verify_jwt = false
+
+[functions.credit-line]
+verify_jwt = false
+
+[functions.rich-menu]
+verify_jwt = false
